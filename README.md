@@ -1,16 +1,16 @@
 <h1 align="center"> MONISHA JAGADEVAN</h1><h3 align="center">PYTHON FULL STACK DEVELOPER</h3><p align="center">
-  <img src="./profile.png" width="180" alt="Monisha Jagadevan"/>
+  <img src="./Profile.png.png" width="180" alt="Monisha Jagadevan"/>
 </p><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Django+%7C+Flask+%7C+React.js;Building+Modern+Web+Applications;AI+%26+Machine+Learning+Enthusiast;Code+Create+Innovate" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Django+%7C+Flask+%7C+React.js;Building+Modern+Web+Applications;AI+%26+Machine+Learning+Enthusiast;Code+Create+Innovate"/> 
 </p><p align="center">
   <a href="https://jmonisha504-sudo.github.io">
     <img src="https://img.shields.io/badge/MY_PORTFOLIO-39FF14?style=for-the-badge&logo=googlechrome&logoColor=black"/>
   </a>
-  <a href="./Monisha_Jagadevan_Resume-1.pdf">
+   <a href="https://github.com/jmonisha504-sudo/jmonisha504-sudo/raw/main/Monisha_Jagadevan_Resume-1.pdf">
     <img src="https://img.shields.io/badge/MY_RESUME-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=39FF14"/>
   </a>
   <a href="https://www.linkedin.com/in/monisha-jagadevan-143b5942a">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+c="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>---
 
