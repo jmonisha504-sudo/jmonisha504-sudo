@@ -42,7 +42,8 @@
 <h2 align="center">🚀 FEATURED PROJECTS</h2>01. 🤖 AI-Powered Text-to-SQL Query Generator
 
 - Converts natural language questions into SQL queries.
-- Schema-aware prompt engineering.
+- Schema-aware prompt engineering
+- Achived 85% test accuracy.
 - Tech: Python, SQL, MySQL.
 
 02. 🌱 Intelligent Crop Recommendation System
