@@ -74,10 +74,10 @@
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:jmonisha504@gmail.com">
-    <img src="https://img.shields.io/badge/Email-black?style=for-the-badge&logo=gmail&logoColor=red"/>
+    <img src="https://img.shields.io/badge/Email-black?style=for-the-badge&logo=gmail&Logo color=red"/>
   </a>
 </p>---
 
-<h2 align="center">🐍 VENUM DEVELOPER</h2><h3 align="center">CODE LIKE A WARRIOR</h3><h3 align="center">BUILD LIKE A LEGEND ⚡</h3><p align="center">
+<h2 align="center"> VENUM DEVELOPER</h2><h3 align="center">CODE LIKE A WARRIOR</h3><h3 align="center">BUILD LIKE A LEGEND ⚡</h3><p align="center">
   <i>UNLEASH YOUR CODE.</i>
 </p>
