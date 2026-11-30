@@ -30,7 +30,7 @@
   <img src="https://img.shields.io/badge/Pandas-black?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-black?style=for-the-badge&logo=numpy&logoColor=blue"/>
 </p><h3 align="center">🛠️ Tools & Technologies</h3><p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman , AWS&theme=dark"/> <img src="https://img.shields.io/badge/Microservices-black?style=for-the-badge"/>
 </p>---
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>01. 🤖 AI-Powered Text-to-SQL Query Generator
