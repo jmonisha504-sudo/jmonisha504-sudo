@@ -9,7 +9,7 @@
 </p>---
 
 <h2 align="center">👩‍💻 ABOUT ME</h2><p align="center">
-  I'm Monisha Jagadevan, a passionate Python Full Stack Developer with an MCA background.
+  I'm Monisha Jagadevan, a passionate Full Stack Developer with an MCA background.
   I enjoy developing modern web applications, building REST APIs,
   working with databases, and exploring Artificial Intelligence.
 </p><p align="center">
